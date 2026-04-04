@@ -99,7 +99,7 @@ We only feed back raw error messages (no human rewriting), measuring the model�
 - This can form a self-reinforcing loop:  
   **more adoption → more training data → better AI support → even more adoption**
 
-<img width="302" height="287" alt="image" src="https://github.com/user-attachments/assets/f7674dd6-67a7-4c93-a3b7-6ef3b43ace0f" />
+<img width="282" height="282" alt="image" src="https://github.com/user-attachments/assets/0f54e9bf-aa23-4c91-b144-09f768b2c34f" />
 
 ---
 
